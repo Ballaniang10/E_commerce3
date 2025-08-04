@@ -1,0 +1,21 @@
+{
+  "name": "plateforme-ecommerce",
+  "version": "1.0.0",
+  "description": "Plateforme E-Commerce Complète avec Paiement et Gestion des Commandes",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && php artisan serve",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "composer install && cd frontend && npm install",
+    "setup-db": "cd backend && php artisan migrate --seed",
+    "test": "cd backend && php artisan test"
+  },
+  "keywords": ["ecommerce", "laravel", "react", "api"],
+  "author": "Groupe Étudiant",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+} 
