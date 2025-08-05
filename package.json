@@ -1,21 +1,19 @@
 {
-  "name": "plateforme-ecommerce",
+  "name": "ecommerce-platform",
   "version": "1.0.0",
-  "description": "Plateforme E-Commerce Complète avec Paiement et Gestion des Commandes",
-  "main": "index.js",
+  "description": "Plateforme e-commerce complète avec Laravel backend",
   "scripts": {
-    "dev": "concurrently \"npm run server\" \"npm run client\"",
-    "server": "cd backend && php artisan serve",
-    "client": "cd frontend && npm start",
-    "build": "cd frontend && npm run build",
-    "install-all": "composer install && cd frontend && npm install",
-    "setup-db": "cd backend && php artisan migrate --seed",
-    "test": "cd backend && php artisan test"
+    "build": "cd backend && composer install --no-dev --optimize-autoloader",
+    "start": "cd backend && php artisan serve --host 0.0.0.0 --port $PORT"
   },
-  "keywords": ["ecommerce", "laravel", "react", "api"],
-  "author": "Groupe Étudiant",
-  "license": "MIT",
-  "devDependencies": {
-    "concurrently": "^8.2.2"
-  }
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ballaniang10/E_commerce3.git"
+  },
+  "keywords": ["ecommerce", "laravel", "php", "react"],
+  "author": "Balla Niang",
+  "license": "MIT"
 } 
